@@ -24,4 +24,40 @@
 // }
 
 
-const h1 = document.querySelector('h1').innerHTML = '<i> farzam</i>' //returns full content withh html tags and what not
+const h1 = document.querySelector('h1').innerHTML = '<i>Some Sort of chicken</i>' //returns full content withh html tags and what not 
+
+const allLinks = document.querySelectorAll("a");
+
+for(let link of allLinks){
+    link.style.color = 'red'
+}
+
+const h2 = document.querySelector("h2");
+
+h2.classList.add('purple')
+h2.classList.add('border')
+h2.classList.remove('border')
+
+h2.classList.toggle("purple")
+h2.classList.toggle("purple")
+h2.classList.toggle("purple")
+h2.classList.toggle("purple")
+h2.classList.toggle("purple")
+
+
+const newImage = document.createElement("img");
+newImage.src='https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Partridge_Silkie_hen.jpg/900px-Partridge_Silkie_hen.jpg'
+document.body.appendChild(newImage);
+
+
+
+newImage.classList.add('square')
+newImage.classList.add('border')
+
+
+const newH3 = document.createElement('h3');
+
+newH3.innerText = 'I am new'
+document.body.appendChild(newH3);
+
+ newH3.innerText = 'I AM A NEW H3!';
