@@ -60,4 +60,21 @@ const newH3 = document.createElement('h3');
 newH3.innerText = 'I am new'
 document.body.appendChild(newH3);
 
- newH3.innerText = 'I AM A NEW H3!';
+newH3.innerText = 'I AM A NEW H3!';
+
+const p = document.querySelector('p');
+
+p.append('i am a new text yayyyy!!!!!!!!!!', 'let me know ifd you think this is cool')
+
+
+
+// const newB = document.querySelector('b');
+
+// newB.innerText= 'Hi i am new text '
+//these two are different
+// newB.prepend('hi my brother ')
+
+
+// const firtsImage = document.querySelector('img');
+
+// firtsImage.remove() //just call remove to remove anything that you want
